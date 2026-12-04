@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keepfix": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/keepfix.cjs", "mcp"]
+    }
+  }
+}

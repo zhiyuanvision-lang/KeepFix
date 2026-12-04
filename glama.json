@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "zhiyuanvision-lang"
+  ],
+  "name": "keepfix-mcp",
+  "description": "Seal historical bugfixes and check every git diff so AI coding agents never silently delete edge-case guards during refactors, for Claude Code, Cursor, VS Code, Antigravity & DeepSeek."
+}

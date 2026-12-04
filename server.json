@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zhiyuanvision-lang/keepfix",
+  "title": "Bugfix Regression Guard · KeepFix",
+  "description": "Stop AI coding agents from deleting historical bugfix guards: seal fixes, check every git diff.",
+  "version": "0.1.0",
+  "websiteUrl": "https://zhiyuanv.com/keepfix.html",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/KeepFix/main/packages/vscode/images/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/zhiyuanvision-lang/KeepFix",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "keepfix-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

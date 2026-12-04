@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.1.0
+
+First release.
+
+- Seal historical bug fixes in `.keepfix/seals.jsonl`: the guard survives line shifts, Prettier/Black/rustfmt/gofmt reformatting and file renames (also renames that are already committed, and plain `mv`).
+- `keepfix check` compares the current `git diff` with every guard and reports deleted guards with the original reason, the missing code and the diff.
+- Agents get a short warning before they edit a guarded file, and can `rebind` a guard after an equivalent rewrite for you to confirm or reject in the panel.
+- Scan Git history for surviving `fix:` commits and turn them into guard candidates.
+- Claude Code, Cursor, VS Code, Antigravity and DeepSeek Harness; MCP server `keepfix-mcp`.

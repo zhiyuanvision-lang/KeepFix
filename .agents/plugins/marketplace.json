@@ -1,0 +1,15 @@
+{
+  "name": "keepfix-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "keepfix",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Keep every bug fix alive: pin historical bugfixes to your AST and stop AI coding agents from accidentally deleting edge-case guards during refactors. Works with DeepSeek Harness, Cursor, Claude Code & VS Code."
+    }
+  ]
+}
