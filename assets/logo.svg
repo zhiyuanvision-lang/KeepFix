@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B6EF0"/>
+      <stop offset="100%" stop-color="#1A3FBF"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="3"/>
+
+  <!-- Shield: the guard around a fix -->
+  <path d="M128 50 L188 72 L188 126 C188 166 162 194 128 208 C94 194 68 166 68 126 L68 72 Z"
+        fill="rgba(255,255,255,0.12)" stroke="#FFFFFF" stroke-width="12" stroke-linejoin="round"/>
+
+  <!-- Check: the fix that stays -->
+  <path d="M100 128 L121 149 L158 108" fill="none" stroke="#FFFFFF" stroke-width="14"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Pin on top: sealed to the code -->
+  <circle cx="128" cy="50" r="15" fill="#FBBF24" stroke="#FFFFFF" stroke-width="6"/>
+</svg>

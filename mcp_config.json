@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "keepfix": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "keepfix-mcp@0.1.0",
+        "mcp"
+      ]
+    }
+  }
+}
