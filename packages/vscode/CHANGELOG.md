@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- New store title and description: "AI Refactor & Bugfix Guard · KeepFix", with search keywords to match.
+- Added demo GIFs, a social preview and a 3-step walkthrough.
+
 ## 0.1.0
 
 First release.

@@ -3,7 +3,7 @@
   "name": "io.github.zhiyuanvision-lang/keepfix",
   "title": "AI Refactor & Bugfix Guard · KeepFix",
   "description": "AI refactor & bugfix guard: stop coding agents from deleting historical bug fixes in git diffs.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://zhiyuanv.com/keepfix.html",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "keepfix-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },
