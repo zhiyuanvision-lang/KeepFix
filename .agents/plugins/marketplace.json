@@ -9,7 +9,7 @@
       "name": "keepfix",
       "source": "./",
       "version": "0.1.0",
-      "description": "Keep every bug fix alive: pin historical bugfixes to your AST and stop AI coding agents from accidentally deleting edge-case guards during refactors. Works with DeepSeek Harness, Cursor, Claude Code & VS Code."
+      "description": "AI refactor & bugfix regression guard: coding agents routinely delete odd-looking edge-case fixes during refactors. KeepFix mines Git bugfixes, warns agents before edits, and flags broken guards inline in your IDE—100% locally."
     }
   ]
 }

@@ -1,3 +1,9 @@
-# KeepFix for DeepSeek Harness (`dsh-keepfix`)
+# AI Refactor & Bugfix Guard · KeepFix (`dsh-keepfix`)
 
-Keep every bug fix alive: pin historical bugfixes to your AST and stop coding agents from accidentally tearing down load-bearing edge-case guards during refactors.
+AI refactor & bugfix regression guard for DeepSeek Harness: mine surviving Git bugfixes, warn coding agents before edits, and catch deleted or inverted edge-case guards in real time with a live toolbar alert badge — 100% locally.
+
+## Install
+
+```bash
+dsh plugin --profile web add dsh-keepfix
+```
