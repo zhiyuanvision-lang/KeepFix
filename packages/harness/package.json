@@ -1,6 +1,6 @@
 {
   "name": "dsh-keepfix",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "AI refactor & bugfix regression guard: coding agents routinely delete odd-looking edge-case fixes during refactors. KeepFix mines Git bugfixes, warns agents before edits, and flags broken guards inline in your IDE—100% locally.",
   "type": "module",
   "homepage": "https://zhiyuanv.com/keepfix.html",

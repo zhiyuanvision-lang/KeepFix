@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "keepfix",
   "displayName": "AI Refactor & Bugfix Guard · KeepFix",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "AI refactor & bugfix regression guard: coding agents routinely delete odd-looking edge-case fixes during refactors. KeepFix mines Git bugfixes, warns agents before edits, and flags broken guards inline in your IDE—100% locally.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+
+- The agent tools that look up, check, seal and rebind guards now also work in a folder without Git; a check there compares every guard with the current files.
+- Replies are never empty: they say which folder and ledger were read, what was stored after a seal or rebind, and what to do when something is missing.
+- A check with an unknown base ref, or in a repository without commits, no longer reports guards as intact without looking at them.
+
 ## 0.1.1
 
 - New store title and description: "AI Refactor & Bugfix Guard · KeepFix", with search keywords to match.
