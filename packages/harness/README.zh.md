@@ -7,3 +7,7 @@
 ```bash
 dsh plugin --profile web add dsh-keepfix
 ```
+
+## 使用
+
+打开右侧栏的新标签页（指南页），点击 **KeepFix** 卡片，即可打开当前会话所在仓库的护栏面板；预览文件时也可以点击预览工具栏的 **`KeepFix`** 按钮。

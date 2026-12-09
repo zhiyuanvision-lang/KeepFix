@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3
+
+- Errors for bad input are readable, empty actions say what happened, and the panel meets WCAG contrast.
+- Store listings now share one source (`listing.json`): the title "AI Refactor & Bugfix Guard · KeepFix", core capabilities, and the same search keywords on every host.
+- Entry points are easier to find in DeepSeek Harness, Antigravity and Cursor.
+
 ## 0.1.2
 
 - The agent tools that look up, check, seal and rebind guards now also work in a folder without Git; a check there compares every guard with the current files.

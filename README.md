@@ -70,6 +70,17 @@ npx -y keepfix-mcp@latest seal --file src/sync/lock.rs --symbol release_permit -
 npx -y keepfix-mcp@latest check
 ```
 
+### 团队 Git `pre-commit` / Lefthook 一键门禁
+
+```yaml
+pre-commit:
+  commands:
+    keepfix:
+      run: npx -y keepfix-mcp@latest check
+```
+
+或一条命令安装原生钩子：`npx -y keepfix-mcp@latest install --git-hook`
+
 ## 诚实边界
 
 - 默认钩子做毫秒级纯静态核对（绝不在后台静默执行任意外部 Shell 命令）；声明了 `verifyCmd` 的护栏可在面板点击「运行验证」或通过 `keepfix check --verify` 显式执行回归测试。
@@ -114,6 +125,17 @@ dsh plugin --profile web add dsh-keepfix
 npx -y keepfix-mcp@latest scan
 npx -y keepfix-mcp@latest check
 ```
+
+### Team Git `pre-commit` & Lefthook Gate
+
+```yaml
+pre-commit:
+  commands:
+    keepfix:
+      run: npx -y keepfix-mcp@latest check
+```
+
+Or install the native `.husky` / Git hook in one line: `npx -y keepfix-mcp@latest install --git-hook`
 
 ## Honest limits
 
