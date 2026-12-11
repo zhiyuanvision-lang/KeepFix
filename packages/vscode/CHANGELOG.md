@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4 (2026-12-11)
+
+- New store title "AI Refactor & Regression Guard · KeepFix", with a description and search keywords picked by what people type in each store.
+- Refreshed demo GIFs and social preview.
+
 ## 0.1.3
 
 - Errors for bad input are readable, empty actions say what happened, and the panel meets WCAG contrast.

@@ -1,4 +1,4 @@
-# AI Refactor & Bugfix Guard · KeepFix
+# AI Refactor & Regression Guard · KeepFix
 
 KeepFix guards historical bug fixes so AI coding agents do not accidentally delete or invert load-bearing edge-case guards during refactors.
 

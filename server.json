@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zhiyuanvision-lang/keepfix",
-  "title": "AI Refactor & Bugfix Guard · KeepFix",
-  "description": "AI refactor & bugfix guard: stop coding agents from deleting historical bug fixes in git diffs.",
-  "version": "0.1.3",
+  "title": "AI Refactor & Regression Guard · KeepFix",
+  "description": "AI refactor & regression guard: stop coding agents from deleting old bug fixes during refactors.",
+  "version": "0.1.4",
   "websiteUrl": "https://zhiyuanv.com/keepfix.html",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "keepfix-mcp",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "transport": {
         "type": "stdio"
       },

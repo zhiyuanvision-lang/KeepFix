@@ -1,4 +1,4 @@
-# AI Refactor & Bugfix Guard · KeepFix — One-Click MCP Installation (`llms-install.md`)
+# AI Refactor & Regression Guard · KeepFix — One-Click MCP Installation (`llms-install.md`)
 
 KeepFix (`keepfix-mcp`) is a 100% local Node.js (>= 18) MCP server and regression guard for AI coding agents: it mines surviving historical bugfixes from Git history, warns coding agents (`< 60 tokens`) before they touch guarded files, and checks every `git diff` to catch deleted edge-case guards or inverted statement sequences (`[ORDER INVERTED]`) with zero comments added to your source code. **No API key, cloud account, cloning, or local build is required.**
 

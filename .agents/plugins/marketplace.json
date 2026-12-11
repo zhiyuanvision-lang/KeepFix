@@ -8,8 +8,8 @@
     {
       "name": "keepfix",
       "source": "./",
-      "version": "0.1.3",
-      "description": "AI refactor & bugfix regression guard: coding agents routinely delete odd-looking edge-case fixes during refactors. KeepFix mines Git bugfixes, warns agents before edits, and flags broken guards inline in your IDE—100% locally."
+      "version": "0.1.4",
+      "description": "AI refactor & regression guard: stop coding agents deleting old bug fixes in a refactor. Mines surviving Git bugfixes, warns the agent before edits, flags deleted or reordered fixes inline in VS Code, Cursor & Claude Code. 100% local."
     }
   ]
 }

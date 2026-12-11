@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/zhiyuanvision-lang/KeepFix/main/packages/vscode/images/icon.png" width="84" height="84" alt="KeepFix Logo" />
-  <h1>AI Refactor &amp; Bugfix Guard · KeepFix</h1>
-  <p><strong>AI 代码重构防误删与防回归——守护每一处历史边缘 Bug 修复不被智能体顺手误删或颠倒顺序</strong></p>
+  <h1>AI Refactor &amp; Regression Guard · KeepFix</h1>
+  <p><strong>AI代码重构防回归与Bug修复保护——守护每一处历史边缘 Bug 修复不被智能体顺手误删或颠倒顺序</strong></p>
   <p><em>Keep every bug fix alive: mine surviving Git bugfixes, warn coding agents before edits, and catch deleted or inverted guards inline</em></p>
 
   <p>
@@ -16,7 +16,7 @@
   </p>
 
   <p>
-    <img src="https://www.zhiyuanv.com/gifs/demo-keepfix-zh.gif" width="880" alt="AI 代码重构防误删与防回归 · KeepFix — 挖掘历史修复、拦截 AI 误删与顺序颠倒、重构自愈演示" />
+    <img src="https://www.zhiyuanv.com/gifs/demo-keepfix-zh.gif" width="880" alt="AI代码重构防回归与Bug修复保护 · KeepFix — 挖掘历史修复、拦截 AI 误删与顺序颠倒、重构自愈演示" />
   </p>
 </div>
 
@@ -93,10 +93,10 @@ pre-commit:
 
 <a id="english"></a>
 
-## English Guide — AI Refactor &amp; Bugfix Guard · KeepFix
+## English Guide — AI Refactor &amp; Regression Guard · KeepFix
 
 <p align="center">
-  <img src="https://www.zhiyuanv.com/gifs/demo-keepfix-en.gif" width="880" alt="AI Refactor & Bugfix Guard · KeepFix — Mine Git bugfixes, catch deleted or inverted guards inline, survive refactors with 0 false alarms" />
+  <img src="https://www.zhiyuanv.com/gifs/demo-keepfix-en.gif" width="880" alt="AI Refactor & Regression Guard · KeepFix — Mine Git bugfixes, catch deleted or inverted guards inline, survive refactors with 0 false alarms" />
 </p>
 
 AI coding agents only see local context. Weeks after you fixed an iOS Safari date bug, an IEEE-754 rounding glitch, or a lock-release ordering race, an agent happily "cleans up" those odd-looking lines during a refactor — resurrecting the production bug.

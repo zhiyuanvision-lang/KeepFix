@@ -1,4 +1,4 @@
-# AI Refactor & Bugfix Guard · KeepFix (Claude Code Full Local Mod)
+# AI Refactor & Regression Guard · KeepFix (Claude Code Full Local Mod)
 
 Full local Claude Code bundle containing the `keepfix` skill, the local `stdio` MCP server (`keepfix_hints`, `keepfix_check`, `keepfix_seal`, `keepfix_rebind`, `keepfix_scan`, `keepfix_open`), and `PreToolUse` / `Stop` regression guard hooks.
 

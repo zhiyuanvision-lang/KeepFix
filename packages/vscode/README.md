@@ -1,11 +1,11 @@
-# AI 代码重构防误删与防回归 · KeepFix (AI Refactor & Bugfix Guard)
+# AI代码重构防回归与Bug修复保护 · KeepFix (AI Refactor & Regression Guard)
 
 **[English Guide ↓](#english-guide) · [🌐 官方网站与文档](https://www.zhiyuanv.com/keepfix.html) · [📦 GitHub Releases](https://github.com/zhiyuanvision-lang/KeepFix/releases)**
 
 **AI 智能体重构代码时只看局部上下文，极易把几周前专门修线上边缘故障的几行救命代码当成“冗余逻辑”顺手删掉。**  
 **KeepFix** 专为 AI 编程（Cursor / VS Code / Claude Code / Codex / Antigravity / DeepSeek Harness）打造：自动从 Git 历史挖掘存活至今的关键 Bug 修复存入 `.keepfix/seals.jsonl`（**业务源码零注释污染**），改前自动提醒、误删或**语句顺序颠倒**时直接在编辑器标出**原生红波浪线 + Quick Fix 恢复提示词**并阻断回退；日常文件改名、行号平移与格式化 **0 误报**。
 
-![AI 代码重构防误删与防回归 · KeepFix 演示](https://www.zhiyuanv.com/gifs/demo-keepfix-zh.gif)
+![AI代码重构防回归与Bug修复保护 · KeepFix 演示](https://www.zhiyuanv.com/gifs/demo-keepfix-zh.gif)
 
 ---
 
@@ -32,11 +32,11 @@ npx -y keepfix-mcp@latest install --claude
 
 <a id="english-guide"></a>
 
-## English Guide — AI Refactor & Bugfix Guard · KeepFix
+## English Guide — AI Refactor & Regression Guard · KeepFix
 
 **Stop AI coding agents from accidentally deleting load-bearing historical bugfixes during refactors.**
 
-![AI Refactor & Bugfix Guard · KeepFix Demo](https://www.zhiyuanv.com/gifs/demo-keepfix-en.gif)
+![AI Refactor & Regression Guard · KeepFix Demo](https://www.zhiyuanv.com/gifs/demo-keepfix-en.gif)
 
 - **Mine Git Bugfixes in 1 Click**: Automatically discover surviving high-confidence `fix:` commits from Git history with zero comments added to your source files.
 - **Inline IDE Diagnostics & Stop Hooks**: Deleted fixes or inverted statement sequences (`[ORDER INVERTED]`) light up native red squiggles, Chesterton's Fence CodeLens, Quick Fix restore prompts, and Claude/Cursor hooks.
